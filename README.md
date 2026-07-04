@@ -1,10 +1,11 @@
 ##  👋 Olá, me chamo Maria Alice🌞
 
 Sou uma desenvolvedora front-end em transição para a área fullstack. Tenho conhecimentos em HTML, CSS, JavaScript, MySQL e Node.js.
-Atualmente, estou ampliando minhas habilidades por meio do curso Programadores do Amanhã, focado em Programação, Inglês e Soft Skills.
+Alumni do Programadores do Amanhã, um curso focado em Programação, Inglês e Soft Skills.
+Atualmente sou estudante de Analise e Desenvolvimento de Sistemas.
 Estou em busca de novas oportunidades na área de tecnologia, onde possa aplicar meus conhecimentos, crescer profissionalmente e contribuir de forma significativa em projetos e equipes comprometidas com inovação.
 
-- 🌱 Estudando TypeScript e React.js
+- 🌱 Estudando Python, Java, TypeScript e React.js
 
 ##
 
