@@ -7,6 +7,9 @@ Estou em busca de novas oportunidades na área de tecnologia, onde possa aplicar
 
 - 🌱 Estudando Python, Java, TypeScript e React.js
 
+- Portifólio: https://portfolio-maria-alice.vercel.app/
+
+
 ##
 
 ### 🤖 Linguagens e Tecnologias
